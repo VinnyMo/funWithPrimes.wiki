@@ -6,7 +6,7 @@
 
 <u>Large Divisors</u> <br>
 Description -<br>
-<pre class="tab">Check primality of large ints starting from n/2 and decrement until you find a divisor. 
+Check primality of large ints starting from n/2 and decrement until you find a divisor. 
 Why? -
 Maybe large numbers tend to have larger divisors than small numbers on average Test Results: Divisors look like they tend to be small numbers, so it didn't do much good to check from n/2 down, things got very much slower Lessons learned: Still might help a bit if we can continue to check up from 1 with one core and check down from n/2 with another somehow. (Hopefully learn how to in parallel programming) Kind of a divide and conquer method or something.
 
