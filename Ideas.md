@@ -4,7 +4,7 @@
 
 ## Tested / Implemented Ideas
 
-<u>Large Divisors</u> <br>
+*<u>Large Divisors</u> <br>
 Description -<br>
 Check primality of large ints starting from n/2 and decrement until you find a divisor.<br>
 Why? -<br>
