@@ -5,7 +5,7 @@
 ## Tested / Implemented Ideas
 
 * Large Divisors <br><br>
-Description -<br>
+<u>Description</u><br>
 Check primality of large ints starting from n/2 and decrement until you find a divisor.<br>
 Why? -<br>
 Maybe large numbers tend to have larger divisors than small numbers on average <br>
