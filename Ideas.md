@@ -1,6 +1,8 @@
 ## Untested / Unimplemented Ideas
 
 * Big Naturals
+* Prime Duos, Prime Quartets, and other (non-triplet) Prime Series<br>
+Do they exist?
 
 ## Tested / Implemented Ideas
 
