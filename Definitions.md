@@ -4,6 +4,6 @@ Number - Any object created using the Unit (any other "object" is an abstraction
 
 Prime - Any number defined uniquely by the Unit (i.e. not composed of other Numbers which have been previously created using the Unit) [can be worded more elegantly]
 
-Prime Difference - the difference between two consecutive primes (3-2= <b>1</b>, 5-3= <b>2</b>)
+Prime Difference - the difference between two consecutive primes (3-2= <b>1</b>, 5-3= <b>2</b>, 7-5= <b>2</b>, etc.)
 
 Prime Series (Prime Difference Triplet) - 
