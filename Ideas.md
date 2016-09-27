@@ -8,7 +8,7 @@
 Description -<br>
 Check primality of large ints starting from n/2 and decrement until you find a divisor.<br>
 Why? -<br>
-Maybe large numbers tend to have larger divisors than small numbers on average 
+Maybe large numbers tend to have larger divisors than small numbers on average <br>
 Test Results -<br>
 Divisors look like they tend to be small numbers, so it didn't do much good to check from n/2 down, things got very much slower<br>
 Lessons learned -<br>
