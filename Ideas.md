@@ -1,10 +1,10 @@
-# Untested / Unimplemented Ideas
+## Untested / Unimplemented Ideas
 
-## Big Naturals
+* Big Naturals
 
-# Tested / Implemented Ideas
+## Tested / Implemented Ideas
 
-## Large Divisors <br><br>
+* Large Divisors <br><br>
 <u>Description</u><br>
 Check primality of large ints starting from n/2 and decrement until you find a divisor.<br>
 <u>Rational</u><br>
