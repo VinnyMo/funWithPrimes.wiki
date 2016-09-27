@@ -1,0 +1,1 @@
+Prime - Any number that is evenly partitioned by the unit and only by the unit.
