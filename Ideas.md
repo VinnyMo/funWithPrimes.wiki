@@ -4,14 +4,23 @@
 
 ## Tested / Implemented Ideas
 
-* Large Divisors <br><br>
+* Large Divisors<br><br>
 <u>Description</u><br>
-Check primality of large ints starting from n/2 and decrement until you find a divisor.<br>
+Check primality of large ints starting from n/2 and decrement until you find a divisor.<br><br>
 <u>Rational</u><br>
-Maybe large numbers tend to have larger divisors than small numbers on average <br>
+Maybe large numbers tend to have larger divisors than small numbers on average <br><br>
 <u>Test Results</u><br>
-Divisors look like they tend to be small numbers, so it didn't do much good to check from n/2 down, things got very much slower<br>
+Divisors look like they tend to be small numbers, so it didn't do much good to check from n/2 down, things got very much slower<br><br>
 <u>Lessons learned</u><br>
 Still might help a bit if we can continue to check up from 1 with one core and check down from n/2 with another somehow. (Hopefully learn how to in parallel programming) Kind of a divide and conquer method or something.
 
-Idea Tested: I want proof that 'if(i > (n / 2)) {i = n; break;}' actually saves CPU time Why?: Because it should, I want proof. Test Results: WITHOUT IF (Ran Frequency Test by 1000 to 500000) - 115.540s WITH IF (Ran Frequency Test by 1000 to 500000) - 63.820s Lessons learned: The if statement is obviously beneficial to the algorithm. Told ya so.
+* Idea Tested<br><br> 
+<u>Description</u><br>
+I want proof that 'if(i > (n / 2)) {i = n; break;}' actually saves CPU time<br><br>
+<u>Rational</u><br>
+Because it should work, I want proof.<br><br>
+<u>Test Results</u><br>
+WITHOUT IF (Ran Frequency Test by 1000 to 500000) - 115.540s<br>
+WITH IF (Ran Frequency Test by 1000 to 500000) - 63.820s<br><br>
+<u>Lessons learned</u><br>
+The if statement is obviously beneficial to the algorithm. Told ya so.
