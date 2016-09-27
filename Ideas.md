@@ -18,9 +18,10 @@ Still might help a bit if we can continue to check up from 1 with one core and c
 <u>Description</u><br>
 I want proof that `if(i > (n / 2)) { i = n; break; }` actually saves CPU time<br><br>
 <u>Rational</u><br>
-Because it should work, I want proof.<br><br>
+Because it should save time, I want proof.<br><br>
 <u>Test Results</u><br>
 WITHOUT IF (Ran Frequency Test by 1000 to 500000) - 115.540s<br>
 WITH IF (Ran Frequency Test by 1000 to 500000) - 63.820s<br><br>
+Test ran on same CPU<br>
 <u>Lessons learned</u><br>
 The if statement is obviously beneficial to the algorithm. Told ya so.
