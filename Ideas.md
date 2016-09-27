@@ -22,6 +22,6 @@ Because it should save time, I want proof.<br><br>
 <u>Test Results</u><br>
 WITHOUT IF (Ran Frequency Test by 1000 to 500000) - 115.540s<br>
 WITH IF (Ran Frequency Test by 1000 to 500000) - 63.820s<br><br>
-Test ran on same CPU<br>
+Test ran on same CPU<br><br>
 <u>Lessons learned</u><br>
 The if statement is obviously beneficial to the algorithm. Told ya so.
