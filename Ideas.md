@@ -14,9 +14,9 @@ Divisors look like they tend to be small numbers, so it didn't do much good to c
 <u>Lessons learned</u><br>
 Still might help a bit if we can continue to check up from 1 with one core and check down from n/2 with another somehow. (Hopefully learn how to in parallel programming) Kind of a divide and conquer method or something.
 
-* Idea Tested<br><br> 
+* Useless Maths<br><br> 
 <u>Description</u><br>
-I want proof that 'if(i > (n / 2)) {i = n; break;}' actually saves CPU time<br><br>
+I want proof that `if(i > (n / 2)) { i = n; break; }` actually saves CPU time<br><br>
 <u>Rational</u><br>
 Because it should work, I want proof.<br><br>
 <u>Test Results</u><br>
