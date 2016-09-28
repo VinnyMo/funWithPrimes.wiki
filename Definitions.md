@@ -6,7 +6,7 @@ Prime - Any number defined uniquely by the Unit (i.e. not composed of other Numb
 
 ℣ - set of all Prime Numbers.
 
-℣<sub>i</sub> - element of α where α<sub>i</sub> is the i<sup>th</sup> term in the sequence of Prime Numbers. ℣<sub>0</sub> = 1.
+℣<sub>i</sub> - element of ℣ where ℣<sub>i</sub> is the i<sup>th</sup> term in the sequence of Prime Numbers. ℣<sub>0</sub> = 1.
 
 Prime Difference - the difference between two consecutive primes (℣<sub>i</sub>-℣<sub>i-1</sub> = ℣<sub>i</sub><sup>th</sup> Prime Difference)
 
