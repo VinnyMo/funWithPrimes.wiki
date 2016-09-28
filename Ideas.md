@@ -3,12 +3,13 @@
 * Big Naturals
 * Prime Duos, Prime Quartets, and other (non-triplet) Prime Series<br>
 Do they exist?
+* Primality Test Parallelization
 
 ## Tested / Implemented Ideas
 
 * Large Divisors<br><br>
 <u>Description</u><br>
-Check primality of large ints starting from n/2 and decrement until you find a divisor.<br><br>
+Check primality of large integers starting from n/2 and decrement until you find a divisor.<br><br>
 <u>Rational</u><br>
 Maybe large numbers tend to have larger divisors than small numbers on average. <br><br>
 <u>Test Results</u><br>
