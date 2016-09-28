@@ -6,6 +6,6 @@ Prime - Any number defined uniquely by the Unit (i.e. not composed of other Numb
 
 Prime Difference - the difference between two consecutive primes (3-2= <b>1</b>, 5-3= <b>2</b>, 7-5= <b>2</b>, etc.)
 
-Prime Difference Series - set of n consecutive Prime Differences which have the same value, represented as {PD<sub>1</sub> PD<sub>2</sub> ... PD<sub>n</sub>}. 
+Prime Difference Series - set of n consecutive Prime Differences which have the same value, represented as {PD<sub>1</sub> PD<sub>2</sub> ... PD<sub>n</sub>}. n denotes "order" of series.
 
 Prime Difference Series Collection (PDS Collection) - Set of all Prime Difference Series of order n. {0<sub>1</sub> 0<sub>2</sub> ... 0<sub>n</sub>} is a member of all PDS Collections. The Lucifer Prime Series is a specialized PDS Collection. 
