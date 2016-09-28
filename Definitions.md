@@ -1,8 +1,8 @@
-⚛ - Fundamental tool of creation
+⚛ - Fundamental tool of creation.
 
-Number - Any object created using ⚛ (any other "object" is an abstraction. Useful, yes, but an abstraction) ["object" needs to be more explicit]
+Number - Concept representing manipulation of ⚛. Can be a collection of any amount of ⚛, a relationship between collections, an absence of ⚛, or any imaginable abstraction of ⚛.
 
-Prime Number - Any Number defined uniquely by the Unit (i.e. not composed of other Numbers which have been previously created using the Unit) [can be worded more elegantly]
+Prime Number - Any Number defined uniquely by ⚛ (i.e. cannot be broken down homogeneously by other Numbers which are created using ⚛)
 
 ℣ - set of all Prime Numbers.
 
