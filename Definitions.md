@@ -6,4 +6,4 @@ Prime - Any number defined uniquely by the Unit (i.e. not composed of other Numb
 
 Prime Difference - the difference between two consecutive primes (3-2= <b>1</b>, 5-3= <b>2</b>, 7-5= <b>2</b>, etc.)
 
-Prime Difference Series - set of n consecutive Prime Differences which have the same value, represented as {PD<sup>1</sup> PD<sup>2</sup> ... PD<sup>n</sup>}.
+Prime Difference Series - set of n consecutive Prime Differences which have the same value, represented as {PD<sub>1</sub> PD<sub>2</sub> ... PD<sub>n</sub>}.
