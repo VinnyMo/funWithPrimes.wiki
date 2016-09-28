@@ -1,4 +1,4 @@
-Unit - Fundamental tool of creation for mathematics [needs a better name, can be worded more elegantly]
+¤ - Fundamental tool of creation for mathematics [needs a better name, can be worded more elegantly]
 
 Number - Any object created using the Unit (any other "object" is an abstraction. Useful, yes, but an abstraction) ["object" needs to be more explicit]
 
