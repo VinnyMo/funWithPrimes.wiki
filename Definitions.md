@@ -2,6 +2,8 @@
 
 Number - Concept representing manipulation of ⚛. Can be a collection of any amount of ⚛, a relationship between collections, an absence of ⚛, or any imaginable abstraction of ⚛. [needs work, bro]
 
+~~~ Gap of definition ~~~
+
 Prime Number - Any Number defined uniquely by ⚛ (i.e. cannot be broken down homogeneously by other Numbers which are created using ⚛)
 
 ℣ - set of all Prime Numbers.
