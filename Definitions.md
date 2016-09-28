@@ -4,6 +4,10 @@ Number - Any object created using the Unit (any other "object" is an abstraction
 
 Prime - Any number defined uniquely by the Unit (i.e. not composed of other Numbers which have been previously created using the Unit) [can be worded more elegantly]
 
+α - set of all Prime Numbers.
+
+α<sub>i</sub> - element of α where α<sub>i</sub> is the i<sup>th</sup> term in the sequence of Prime Numbers. α<sub>0</sub> = 1.
+
 Prime Difference - the difference between two consecutive primes (3-2= <b>1</b>, 5-3= <b>2</b>, 7-5= <b>2</b>, etc.)
 
 Prime Difference Series - set of n consecutive Prime Differences which have the same value, represented as {PD<sub>1</sub> PD<sub>2</sub> ... PD<sub>n</sub>}. n denotes "order" of series.
