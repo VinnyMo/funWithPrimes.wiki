@@ -1,8 +1,9 @@
 ## Untested / Unimplemented Ideas
 
 * Big Naturals
-* Prime Duos, Prime Quartets, and other (non-triplet) Prime Series<br>
-Do they exist?
+* Prime Duos, Prime Quartets, and other (non-order-three) Prime Series<br>
+Do they exist?<br>
+Progress: Order 2 Prime Series might have some interesting tid-bits. I made a little progress before my processes wouldn't run anymore on "student.cs.uni.edu". I suspect foul play.<br>
 * Primality Test Parallelization
 
 ## Tested / Implemented Ideas
