@@ -4,7 +4,8 @@
 * Prime Duos, Prime Quartets, and other non-order-three Prime Series<br>
 Do they exist?<br>
 Progress: Order 2 Prime Series might have some interesting tid-bits. I made a little progress before my processes wouldn't run anymore on the server. I suspect foul play.<br>
-* Primality Test Parallelization
+* Primality Test Parallelization<br>
+Progress: Serial for 472882027 - 2.870s, Parallel w/ 2 threads - 1.490s, Parallel w/ 3 threads - 3.030s,Parallel w/ 4 threads - 4.780s
 
 ## Tested / Implemented Ideas
 
