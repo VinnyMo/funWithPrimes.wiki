@@ -15,3 +15,5 @@ Prime Difference - the difference between two consecutive primes (℣<sub>i</sub
 Prime Difference Series - set of n consecutive Prime Differences which have the same value, represented as {PD<sub>1</sub> PD<sub>2</sub> ... PD<sub>n</sub>}. n denotes "order" of series.
 
 Prime Difference Series Collection (PDS Collection) - Set of all Prime Difference Series of order n. {0<sub>1</sub> 0<sub>2</sub> ... 0<sub>n</sub>} is a member of all PDS Collections. The Lucifer Prime Series is a specialized PDS Collection, and its name is somewhat misleading (but it sounds cool). 
+
+Prime Divisor Set
