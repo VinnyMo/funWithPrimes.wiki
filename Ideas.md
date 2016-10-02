@@ -4,8 +4,7 @@
 * Prime Duos, Prime Quartets, and other non-order-three Prime Series<br>
 Do they exist?<br>
 Progress: Order 2 Prime Series might have some interesting tid-bits. I made a little progress before my processes wouldn't run anymore on the server. I suspect foul play.<br>
-* Primality Test Parallelization<br>
-Progress: Serial for 472882027 - 2.870s, Parallel w/ 2 threads - 1.490s, Parallel w/ 3 threads - 3.030s,Parallel w/ 4 threads - 4.780s
+
 
 ## Tested / Implemented Ideas
 
@@ -30,3 +29,6 @@ WITH IF (Ran Frequency Test by 1000 to 500000) - 63.820s<br><br>
 Tests ran on same CPU.<br><br>
 <u>Lessons learned</u><br>
 The if statement is obviously beneficial to the algorithm. Told ya so.
+
+* Primality Test Parallelization<br>
+The only thing a parallelized primality test would help would be the rare cases of numbers that are somehow "halfway prime" numbers, if you will. For the most composite numbers (most numbers), even divisors will be down around the single digits. It's not until prime or "almost prime" numbers that divisors shoot up into what I would spread out between cores. This actually makes the primality test slower for most of my applications because we're wasting time spreading needless work around.
