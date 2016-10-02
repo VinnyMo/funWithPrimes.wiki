@@ -15,7 +15,7 @@ Check primality of large integers starting from n/2 and decrement until you find
 Maybe large numbers tend to have larger divisors than small numbers on average. <br><br>
 <u>Test Results</u><br>
 Divisors look like they tend to be small numbers, so it didn't do much good to check from n/2 down, things got very much slower.<br><br>
-<u>Lessons learned</u><br>
+<u>Lessons Learned</u><br>
 Still might help a bit if we can continue to check up from 1 with one core and check down from n/2 with another somehow. (Hopefully learn how to in parallel programming) Kind of a divide and conquer method or something.<br><br>
 
 * Useless Maths<br><br> 
@@ -27,8 +27,16 @@ Because it should save time, I want proof.<br><br>
 WITHOUT IF (Ran Frequency Test by 1000 to 500000) - 115.540s<br>
 WITH IF (Ran Frequency Test by 1000 to 500000) - 63.820s<br><br>
 Tests ran on same CPU.<br><br>
-<u>Lessons learned</u><br>
+<u>Lessons Learned</u><br>
 The if statement is obviously beneficial to the algorithm. Told ya so.
 
 * Primality Test Parallelization<br>
+
+<u>Description</u><br>
+I want a hyper-fast primality test. Maybe this can be achieved by splitting up chunks of possible divisors between cores.<br><br>
+<u>Rational</u><br>
+I could run more tests in less time or test a larger set of numbers.<br><br>
+<u>Test Results</u><br>
+Nothing really ever helped. In some cases testing certain numbers would be slightly faster.<br><br>
+<u>Lessons Learned</u><br>
 The only thing a parallelized primality test would help would be the rare cases of somehow "halfway prime" numbers, if you will. For the most composite numbers (most numbers), even divisors will be down around the single digits. It's not until prime or "almost prime" numbers that divisors shoot up into what I would spread out between cores. This actually makes the primality test slower for most of my applications because we're wasting time spreading needless work around.
