@@ -28,7 +28,7 @@ WITHOUT IF (Ran Frequency Test by 1000 to 500000) - 115.540s<br>
 WITH IF (Ran Frequency Test by 1000 to 500000) - 63.820s<br><br>
 Tests ran on same CPU.<br><br>
 <u>Lessons Learned</u><br>
-The if statement is obviously beneficial to the algorithm. Told ya so.
+The if statement is obviously beneficial to the algorithm. Told ya so.<br><br>
 
 * Primality Test Parallelization<br><br>
 <u>Description</u><br>
