@@ -30,7 +30,7 @@ Tests ran on same CPU.<br><br>
 <u>Lessons Learned</u><br>
 The if statement is obviously beneficial to the algorithm. Told ya so.
 
-* Primality Test Parallelization<br>
+* Primality Test Parallelization<br><br>
 <u>Description</u><br>
 I want a hyper-fast primality test. Maybe this can be achieved by splitting up chunks of possible divisors between cores.<br><br>
 <u>Rational</u><br>
