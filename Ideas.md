@@ -31,4 +31,4 @@ Tests ran on same CPU.<br><br>
 The if statement is obviously beneficial to the algorithm. Told ya so.
 
 * Primality Test Parallelization<br>
-The only thing a parallelized primality test would help would be the rare cases of numbers that are somehow "halfway prime" numbers, if you will. For the most composite numbers (most numbers), even divisors will be down around the single digits. It's not until prime or "almost prime" numbers that divisors shoot up into what I would spread out between cores. This actually makes the primality test slower for most of my applications because we're wasting time spreading needless work around.
+The only thing a parallelized primality test would help would be the rare cases of somehow "halfway prime" numbers, if you will. For the most composite numbers (most numbers), even divisors will be down around the single digits. It's not until prime or "almost prime" numbers that divisors shoot up into what I would spread out between cores. This actually makes the primality test slower for most of my applications because we're wasting time spreading needless work around.
