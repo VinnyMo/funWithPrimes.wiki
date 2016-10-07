@@ -4,8 +4,7 @@
 * Prime Duos, Prime Quartets, and other non-order-three Prime Series<br>
 Do they exist?<br>
 Progress: Order 2 Prime Series might have some interesting tid-bits. I made a little progress before my processes wouldn't run anymore on the server. I suspect foul play.<br>
-* Fermat's Little Theorem
-
+* Sieve Primality Test
 
 ## Tested / Implemented Ideas
 
@@ -40,3 +39,13 @@ I could run more tests in less time or test a larger set of numbers.<br><br>
 Nothing really ever helped. In some cases testing certain numbers would be slightly faster.<br><br>
 <u>Lessons Learned</u><br>
 The only thing a parallelized primality test would help would be the rare cases of somehow "halfway prime" numbers, if you will. For the most composite numbers (most numbers), even divisors will be down around the single digits. It's not until prime or "almost prime" numbers that divisors shoot up into what I would spread out between cores. This actually makes the primality test slower for most of my applications because we're wasting time spreading needless work around.
+
+* Fermat's Little Theorem<br><br>
+<u>Description</u><br>
+I still want a hyper-fast primality test. I had read about Fermat's Little Theorem and someone had said it was much more efficient at testing for primes than my original version was.<br><br>
+<u>Rational</u><br>
+I could run more tests in less time or test a larger set of numbers.<br><br>
+<u>Test Results</u><br>
+I never really fully wrapped my head around the concept behind Fermat's Little Theorem. At least not how it applied to prime numbers. I could see how a^(p-1) was congruent to 1 (mod p), but I didn't fully understand why. Come to find out that there are composite numbers that fail this test and appear prime, called Carmichael numbers. This really turned me off to the idea of using Fermat's Little Theorem in my primality testing because I want 100% accuracy.<br><br>
+<u>Lessons Learned</u><br>
+Sieve of Eratosthenes might be a better method to speed up my primality testing. We'll see.<br><br>
