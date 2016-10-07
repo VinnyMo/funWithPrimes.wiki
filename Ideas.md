@@ -4,7 +4,6 @@
 * Prime Duos, Prime Quartets, and other non-order-three Prime Series<br>
 Do they exist?<br>
 Progress: Order 2 Prime Series might have some interesting tid-bits. I made a little progress before my processes wouldn't run anymore on the server. I suspect foul play.<br>
-* Sieve Primality Test
 
 ## Tested / Implemented Ideas
 
@@ -49,3 +48,13 @@ I could run more tests in less time or test a larger set of numbers.<br><br>
 I never really fully wrapped my head around the concept behind Fermat's Little Theorem. At least not how it applied to prime numbers. I could see how a^(p-1) was congruent to 1 (mod p), but I didn't fully understand why. Come to find out that there are composite numbers that fail this test and appear prime, called Carmichael numbers. This really turned me off to the idea of using Fermat's Little Theorem in my primality testing because I want 100% accuracy.<br><br>
 <u>Lessons Learned</u><br>
 Sieve of Eratosthenes might be a better method to speed up my primality testing. We'll see.<br><br>
+
+* Sieve Primality Test<br><br>
+<u>Description</u><br>
+Still lookin' for that hyper-fast primality test. I extended upon the Sieve of Eratosthenes concept last night and wanted to try it out.
+<u>Rational</u><br>
+Maybe integer addition and array traversal is much faster than modular arithmetic.<br><br>
+<u>Test Results</u><br>
+As for primality testing, it was a bust. Especially with large prime numbers.<br><br>
+<u>Lessons Learned</u><br>
+Though it's inefficient for testing individual numbers, the Sieve can create lists of primes, prime divisors and the lot in the blink of an eye. So though it may not be good for testing to see if a number is prime, it's going to be an excellent addition to my repertoire for studying the nature of prime numbers.
