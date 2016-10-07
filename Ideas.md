@@ -57,5 +57,5 @@ Maybe integer addition and array traversal is much faster than modular arithmeti
 <u>Test Results</u><br>
 As for primality testing, it was a bust. Especially with large prime numbers.<br><br>
 <u>Lessons Learned</u><br>
-Though it's inefficient for testing individual numbers, the Sieve can create lists of primes, prime divisors and the lot in the blink of an eye. So though it may not be good for testing to see if a number is prime, it's going to be an excellent addition to my repertoire for studying the nature of prime numbers.<br>
+Though it's inefficient for testing individual numbers, the Sieve can create lists of primes, prime divisors and the lot in the blink of an eye. So though it may not be good for testing to see if a number is prime, it's going to be an excellent addition to my repertoire for studying the nature of prime numbers.<br><br>
 Also, I've been looking into this idea of sort of a continuous "degree of primality". For example; 2, 4, 6, etc are the "least prime" numbers (I think there might be a "natural" number greater than 8 but less than 9, but I haven't found it yet) and 2, 3, 5, 7, etc are the "most prime" numbers. You can find "degrees of primality" by using my modified sieve. Quite interesting stuff.<br><br>
