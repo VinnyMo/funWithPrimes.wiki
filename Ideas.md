@@ -51,7 +51,7 @@ Sieve of Eratosthenes might be a better method to speed up my primality testing.
 
 * Sieve Primality Test<br><br>
 <u>Description</u><br>
-Still lookin' for that hyper-fast primality test. I extended upon the Sieve of Eratosthenes concept last night and wanted to try it out.
+Still lookin' for that hyper-fast primality test. I extended upon the Sieve of Eratosthenes concept last night and wanted to try it out.<br><br>
 <u>Rational</u><br>
 Maybe integer addition and array traversal is much faster than modular arithmetic.<br><br>
 <u>Test Results</u><br>
