@@ -38,7 +38,7 @@ I could run more tests in less time or test a larger set of numbers.<br><br>
 <u>Test Results</u><br>
 Nothing really ever helped. In some cases testing certain numbers would be slightly faster.<br><br>
 <u>Lessons Learned</u><br>
-The only thing a parallelized primality test would help would be the rare cases of somehow "halfway prime" numbers, if you will. For the most composite numbers (most numbers), even divisors will be down around the single digits. It's not until prime or "almost prime" numbers that divisors shoot up into what I would spread out between cores. This actually makes the primality test slower for most of my applications because we're wasting time spreading needless work around.
+The only thing a parallelized primality test would help would be the rare cases of somehow "halfway prime" numbers, if you will. For the most composite numbers (most numbers), even divisors will be down around the single digits. It's not until prime or "almost prime" numbers that divisors shoot up into what I would spread out between cores. This actually makes the primality test slower for most of my applications because we're wasting time spreading needless work around.<br><br>
 
 * Fermat's Little Theorem<br><br>
 <u>Description</u><br>
