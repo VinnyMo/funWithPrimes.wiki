@@ -16,4 +16,4 @@ Prime Difference Series - set of n consecutive Prime Differences which have the 
 
 Prime Difference Series Collection (PDS Collection) - Set of all Prime Difference Series of order n. {0<sub>1</sub> 0<sub>2</sub> ... 0<sub>n</sub>} is a member of all PDS Collections. The Lucifer Prime Series is a specialized PDS Collection, and its name is somewhat misleading (but it sounds cool). 
 
-Prime Divisor Set
+Natural Decomposition Set - Set of all numbers (not just primes) from ℣<sub>i</sub>+1 (for i>1) to ℣<sub>i+1</sub> that have been decomposed to their most basic state. {1 2 3} may, in some cases, be considered its own Natural Decomposition Set. The first 8 Natural Decomposition Sets (in the case where {1}, {2}, and {3} are considered unique members of their own set) are {1}, {2}, {3}, {2 5}, {2 7}, {2 3 2 11}, {2 13}, and {2 3 2 17}.
