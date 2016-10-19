@@ -1,13 +1,22 @@
 ## Primality Test
-**Brute-Force Modular Primality Test** on 472,882,027 (a relatively big prime): 3.050s<br>
-Prime Sieve Primality Test on 472,882,027: 216.360s<br><br>
-NOTE: Trials run on university CPU, print time negligible.
+**Brute-Force Modular Primality Test** on 472,882,027 (a relatively large prime): 3.050s<br>
+Naive Sieve of Eratosthenes based Primality Test on 472,882,027: 216.360s<br><br>
+NOTE: Trials run on university CPU.
 
-## Prime Divisors
+## First Degree Natural Decomposition
 Brute-Force Modular Primality Test method to 1,000,000: 182.913s<br>
-**Prime Sieve method** to 1,000,000: 0.186s<br>
+**Sieve of Eratosthenes method** to 1,000,000: 0.186s<br>
 
 _Extras:_<br>
-Prime Sieve method to 10,000,000: 2.298s<br>
-Prime Sieve method to 100,000,000: 29.256s<br><br>
-NOTE: Trials run on Angela, not average runtime (to-do)
+Sieve of Eratosthenes method to 10,000,000: 2.298s<br>
+Sieve of Eratosthenes method to 100,000,000: 29.256s<br><br>
+NOTE: Trials run on Angela, not average run-time.
+
+## Prime Frequency
+Brute-Force Modular Primality Test method by 1,000 to 1,000,000: 117.113s<br>
+**Sieve of Eratosthenes method** by 1,000 to 1,000,000: 0.137s<br>
+
+_Extras:_<br>
+Sieve of Eratosthenes method by 1,000 to 10,000,000: 1.793s<br>
+Sieve of Eratosthenes method by 1,000 to 100,000,000: 24.507s<br><br>
+NOTE: Trials run on Angela, not average run-time.
