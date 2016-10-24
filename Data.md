@@ -1,1 +1,1 @@
-[Natural Decomposition to 100,000,000](https://drive.google.com/file/d/0BydvVck5REUVUzdkcjd3dXB4S2c/view?usp=sharing) (Plain text file - 264 MB)
+[Natural Decomposition to 100,000,000](https://drive.google.com/file/d/0BydvVck5REUVUzdkcjd3dXB4S2c/view?usp=sharing) (Low quality plain text file - 264 MB)
