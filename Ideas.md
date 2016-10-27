@@ -5,7 +5,7 @@
 Do they exist?<br>
 Progress: Order 2 Prime Series might have some interesting tid-bits. I made a little progress before my processes wouldn't run anymore on the server. I suspect foul play.<br>
 * Modified Sieve of Eratosthenes matrix (Degree of Primality Testing)
-* Parallelized Sieve of Eratosthenes - Cyclic distribution of work i.e. with 4 threads core 0 does level 1, core 1 does level 2, core 2 does level 3, core 3 does level 4, core 0 does level 5, etc. Since its rather unpredictable, I think this would be the best way to split up work roughly evenly. Core 0 will still be stuck with the most, maybe do some creative load balancing but that might just be too complicated. They can all modify a huge 1D binary matrix of booleans. Shouldn't have any true dependencies.
+* Parallelized Sieve of Eratosthenes - Cyclic distribution of work i.e. with 4 threads core 0 does level 1, core 1 does level 2, core 2 does level 3, core 3 does level 4, core 0 does level 5, etc. Since its rather unpredictable, I think this would be the best way to split up work roughly evenly. Core 0 will still be stuck with the most, maybe do some creative load balancing but that might just be too complicated. They can all modify a huge array of booleans. Shouldn't have any true dependencies.
 
 ## Tested / Implemented Ideas
 
