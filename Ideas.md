@@ -5,6 +5,7 @@
 Do they exist?<br>
 Progress: Order 2 Prime Series might have some interesting tid-bits. I made a little progress before my processes wouldn't run anymore on the server. I suspect foul play.<br>
 * Modified Sieve of Eratosthenes matrix (Degree of Primality Testing)
+* Parallelized Sieve of Eratosthenes - Cyclic distribution of work i.e. with 4 threads core 0 does level 1, core 1 does level 2, core 2 does level 3, core 3 does level 4, core 0 does level 5, etc.
 
 ## Tested / Implemented Ideas
 
