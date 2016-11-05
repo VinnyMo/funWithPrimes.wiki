@@ -21,5 +21,5 @@ _Extras:_<br>
 Sieve of Eratosthenes method by 1,000 to 10,000,000: 1.793s<br>
 Sieve of Eratosthenes method by 1,000 to 100,000,000: 24.507s<br>
 Parallelized Sieve of Eratosthenes method* by 1,000 to 10,000,000: 0.798s<br>
-Parallelized Sieve of Eratosthenes method* by 1,000 to 100,000,000: 9.108s<br>
+Parallelized Sieve of Eratosthenes method* by 1,000 to 100,000,000: 9.108s<br><br>
 NOTE: Trials run on hyper-threaded 2-core (4 logical cores) i7 processor, not average run-time.<br>
