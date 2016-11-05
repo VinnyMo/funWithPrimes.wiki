@@ -15,12 +15,12 @@ NOTE: Trials run on hyper-threaded 2-core (4 logical cores) i7 processor, not av
 ## Prime Frequency
 Brute-Force Modular Primality Test method by 1,000 to 1,000,000: 117.113s<br>
 Sieve of Eratosthenes method by 1,000 to 1,000,000: 0.137s<br>
-**Parallelized Sieve of Eratosthenes method*** by 1,000 to 1,000,000: 0.047s<br> 
+**Parallelized Sieve of Eratosthenes method** by 1,000 to 1,000,000: 0.047s<br> 
 
 _Extras:_<br>
 Sieve of Eratosthenes method by 1,000 to 10,000,000: 1.793s<br>
 Sieve of Eratosthenes method by 1,000 to 100,000,000: 24.507s<br>
-Parallelized Sieve of Eratosthenes method* by 1,000 to 10,000,000: 0.439s<br>
-Parallelized Sieve of Eratosthenes method* by 1,000 to 100,000,000: 5.029s<br>
-Parallelized Sieve of Eratosthenes method* by 1,000 to 1,000,000,000: 60.514s<br><br>
+Parallelized Sieve of Eratosthenes method by 1,000 to 10,000,000: 0.439s<br>
+Parallelized Sieve of Eratosthenes method by 1,000 to 100,000,000: 5.029s<br>
+Parallelized Sieve of Eratosthenes method by 1,000 to 1,000,000,000: 60.514s<br><br>
 NOTE: Trials run on hyper-threaded 2-core (4 logical cores) i7 processor, not average run-time.<br>
