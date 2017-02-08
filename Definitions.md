@@ -10,7 +10,7 @@ Prime Number - Any Number defined uniquely by ⚛ (i.e. cannot be broken down ho
 
 ℣<sub>i</sub> - element of ℣ where ℣<sub>i</sub> is the i<sup>th</sup> term in the sequence of Prime Numbers. ℣<sub>0</sub> = 1.
 
-Prime Difference - the difference between two consecutive primes (℣<sub>i</sub>-℣<sub>i-1</sub> = i<sup>th</sup> Prime Difference)
+Prime Difference - the difference between two consecutive primes (℣<sub>i+1</sub>-℣<sub>i</sub> = i<sup>th</sup> Prime Difference)
 
 Prime Difference Series - set of n consecutive Prime Differences which have the same value, represented as {PD<sub>1</sub> PD<sub>2</sub> ... PD<sub>n</sub>}. n denotes "order" of series.
 
