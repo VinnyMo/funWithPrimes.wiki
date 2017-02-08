@@ -21,7 +21,7 @@ Still might help a bit if we can continue to check up from 1 with one core and c
 
 * Useless Maths<br><br> 
 <u>Description</u><br>
-I want proof that `if(i > (n / 2)) { i = n; break; }` iny my brute-force modular primality algorithm actually saves CPU time.<br><br>
+I want proof that `if(i > (n / 2)) { i = n; break; }` in my brute-force modular primality algorithm actually saves CPU time.<br><br>
 <u>Rational</u><br>
 Because it should save time, I want proof.<br><br>
 <u>Test Results</u><br>
