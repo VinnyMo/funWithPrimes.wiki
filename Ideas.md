@@ -1,5 +1,9 @@
 ## Untested / Unimplemented Ideas
 
+* Constructing Large Primes<br>
+Kind of a bedtime idea. Maybe there's a way to construct a prime number outright. I don't know. Maybe.<br>
+* Overflow<br>
+Even when the number tested for primality exceeds data type maximum, true/false is still returned. Do some research on overflow to see how this is handled. Maybe there's a trick.<br>
 * Big Naturals
 * Prime Duos, Prime Quartets, and other non-order-three Prime Series<br>
 Do they exist?<br>
